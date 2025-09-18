@@ -7,3 +7,8 @@
 ```
 /home/pdewari/miniconda3/bin/table2asn -M n -J -c w -euk -t template.sbt -locus-tag-prefix V6R79 -gaps-min 10 -l paired-ends -j "[organism=Siganus canaliculatus] [isolate=DA-2024a]" -i fSigCan1_1.ref.fa -f SIGCAN1A.fixed.gff3 -o fSigCan1.sqn -Z -V b
 ```
+
+Outputs: 
+Will be using one threads  
+Recognized annotation format: GFF3  
+Falling back on built-in data for popular organisms.  
