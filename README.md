@@ -1,7 +1,7 @@
 ### Generate .sqn file for GenBank submission using table2asn
 
 
- 1. Install table2asn using bioconda on local machine, doesn't need too many threads
+ 1. Install table2asn using [bioconda](https://anaconda.org/bioconda/table2asn) on local machine, doesn't need too many threads
  2. Prepare input files; needs fasta, gff3, and a template file. More info [here](https://www.ncbi.nlm.nih.gov/genbank/table2asn/)
 
 ```
